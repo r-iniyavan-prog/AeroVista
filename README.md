@@ -8,16 +8,6 @@ A responsive web app starter with an interactive 3D globe, worldwide place searc
 - Open-Meteo Forecast + Geocoding APIs for global weather data
 - Express + OpenAI Responses API for the AI assistant
 
-## Run locally
-1. Install Node.js 20 or newer.
-2. In this folder, run `npm install`.
-3. Copy `.env.example` to `.env`.
-4. Add your OpenAI API key to `.env` to enable AI chat. Keep it server-side; never add it to frontend code.
-5. Run `npm run dev`.
-6. Open `http://localhost:5173`.
-
-The weather dashboard works without an OpenAI key. The AI chat requires a valid API key and may incur API usage charges.
-
 ## Features
 - Drag to rotate and zoom the globe; click the globe to load a coordinate.
 - Search for a city or place and select a result.
